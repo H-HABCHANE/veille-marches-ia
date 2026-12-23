@@ -1,0 +1,42 @@
+# Trois services sur la machine. Seule l'API est publiée, et seulement en local.
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: veille
+      POSTGRES_DB: veille
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?à définir dans .env}
+    volumes: ["donnees:/var/lib/postgresql"]
+    networks: [interne]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U veille"]
+      interval: 5s
+      retries: 12
+
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: ["-m", "/modeles/${MODELE_GGUF:-Qwen3-4B-Q4_K_M.gguf}", "-c", "4096", "-np", "1", "--host", "0.0.0.0"]
+    volumes: ["${DOSSIER_MODELES:?à définir dans .env}:/modeles:ro"]
+    networks: [interne]          # réseau sans accès à Internet : le LLM ne peut rien envoyer
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  api:
+    build: .
+    environment:
+      VEILLE_DB: postgresql://veille:${POSTGRES_PASSWORD}@db:5432/veille
+      VEILLE_LLM: http://llm:8080
+      VEILLE_JETON_LECTURE: ${VEILLE_JETON_LECTURE:?à définir dans .env}
+      VEILLE_JETON_DECISION: ${VEILLE_JETON_DECISION:?à définir dans .env}
+    volumes: ["cache:/cache"]
+    ports: ["127.0.0.1:8000:8000"]
+    networks: [interne, externe] # l'API a besoin d'Internet pour lire le BOAMP
+    depends_on:
+      db: {condition: service_healthy}
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+networks:
+  interne: {internal: true}
+  externe: {}
+volumes: {donnees: {}, cache: {}}

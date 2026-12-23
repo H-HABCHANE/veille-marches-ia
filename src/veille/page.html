@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titre}}</title>
+<style>
+:root{color-scheme:light dark;--fond:light-dark(#f6f7f8,#15181b);--carte:light-dark(#fff,#1f2428);--texte:light-dark(#1b2227,#e8ecee);--doux:light-dark(#5a666e,#9dabb3);--trait:light-dark(#d8dee2,#343c42);--accent:light-dark(#0b5d6b,#6cc5d4)}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px 16px}h1{font-size:1.5rem;margin:0 0 4px}p{margin:4px 0}
+.doux{color:var(--doux);font-size:.9rem}form,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+input,select,button{font:inherit;padding:8px 12px;border:1px solid var(--trait);border-radius:6px;background:var(--carte);color:inherit}
+button{cursor:pointer}button.oui{background:var(--accent);color:var(--carte);border-color:var(--accent)}
+article{background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:16px;margin:12px 0}
+h2{font-size:1.05rem;margin:0}blockquote{margin:8px 0;padding-left:12px;border-left:3px solid var(--accent)}a{color:var(--accent)}
+</style></head><body><main>
+<h1>Opportunités à valider</h1>
+<p class="doux">L'agent propose, une personne décide. Rien n'est envoyé aux acheteurs.</p>
+<form id="f"><input id="jeton" type="password" placeholder="Jeton d'accès" aria-label="Jeton d'accès" autocomplete="off">
+<select id="statut" aria-label="Statut"><option value="a_valider">À valider</option><option value="a_examiner">À examiner</option><option value="validee">Validées</option><option value="refusee">Refusées</option><option value="ecartee">Écartées</option></select>
+<button>Afficher</button></form><p id="info" class="doux" role="status"></p><div id="liste"></div>
+<script>
+const $=i=>document.getElementById(i), el=(b,t,c)=>{const e=document.createElement(b);if(t)e.textContent=t;if(c)e.className=c;return e};
+const appel=(u,o={})=>fetch(u,{...o,headers:{'X-Jeton':$('jeton').value}});
+async function charger(){const r=await appel('/opportunites?statut='+$('statut').value);$('liste').replaceChildren();
+ if(!r.ok){$('info').textContent=r.status===403?'Jeton refusé.':'Erreur '+r.status;return}
+ const l=await r.json();$('info').textContent=l.length+' opportunité(s)';
+ for(const o of l){const a=el('article');a.append(el('h2',o.objet),el('p',o.acheteur+' · limite : '+(o.date_limite?new Date(o.date_limite).toLocaleDateString('fr-FR'):'non précisée'),'doux'));
+  if(o.citation)a.append(el('blockquote',o.citation));a.append(el('p',(o.raison?o.raison+' ':'')+'('+o.motif+')'));
+  const n=el('nav'),u=el('a','Voir l’avis');if(o.url.startsWith('https://www.boamp.fr/'))u.href=o.url;u.rel='noreferrer';u.target='_blank';n.append(u);
+  if(o.statut.startsWith('a_'))for(const [d,t,c] of [['valider','Valider','oui'],['refuser','Refuser','']]){const b=el('button',t,c);b.onclick=async()=>{const r=await appel('/opportunites/'+encodeURIComponent(o.id)+'/'+d,{method:'POST'});if(r.ok)charger();else $('info').textContent='Décision refusée : jeton sans droit de décision.'};n.append(b)}
+  a.append(n);$('liste').append(a)}}
+$('f').onsubmit=e=>{e.preventDefault();charger()};
+</script></main></body></html>

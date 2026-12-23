@@ -1,0 +1,23 @@
+# Profil d'une PME fictive de machines spéciales. À adapter à l'entreprise réelle.
+entreprise: PME fictive de machines spéciales
+metier: >-
+  Conception, prototypage et fabrication de machines spéciales : usinage, perçage et alésage sur site,
+  machines téléopérées et robotique, systèmes de démantèlement, équipements de contrôle et bancs d'essais,
+  pour le nucléaire, le naval, l'énergie et l'industrie lourde.
+hors_metier: >-
+  Bâtiment, nettoyage, fournitures courantes, informatique de gestion, véhicules, formation,
+  achat de machines standard sur catalogue.
+collecte:
+  mots_cles: [usinage, robot, robotique, démantèlement, nucléaire, "banc d'essai", "banc d'essais", machine-outil,
+    chaudronnerie, tuyauterie, manutention, navire, "maintenance industrielle", outillage, "contrôle non destructif",
+    téléopéré, prototype, "machine spéciale", mécanique, "levage"]
+  # Préfixes CPV : machines industrielles (42), instruments d'essai (38), réacteurs (443), R&D (73), ingénierie (713)
+  cpv: ["42", "38", "443", "73", "713", "505", "507"]
+analyse:
+  modele_embeddings: intfloat/multilingual-e5-small
+  modele_llm: Qwen3-4B-Q4_K_M
+  seuil_similarite: 0.0         # désactivé : la similarité seule écarte trop de bonnes annonces (reports/RESULTATS.md)
+  note_min: 2                   # sur 3
+  max_caracteres: 1800
+  max_essais: 2
+conservation_jours: 180         # au-delà, les annonces non retenues sont supprimées
