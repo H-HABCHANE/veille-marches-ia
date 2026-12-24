@@ -1,0 +1,23 @@
+[
+ {"partie":"reglage","q":"Qui envoie la liste des joints non conformes ?","source":"CR-01, ligne 3","mot":"Nadir"},
+ {"partie":"reglage","q":"Quel est le retard du banc d'essai ?","source":"RAME-B.xml, tâche B1","mot":"3"},
+ {"partie":"reglage","q":"Quel est le numéro de téléphone de Karim ?","source":null},
+ {"partie":"test","q":"Quel devis a été validé pour l'outillage de la rame A ?","source":"CR-04, ligne 4","mot":"12"},
+ {"partie":"test","q":"Pourquoi l'ouverture du dépôt est-elle menacée ?","source":"CR-09, ligne 4","mot":"mairie"},
+ {"partie":"test","q":"À quel atelier le lot freinage est-il confié ?","source":"CR-08, ligne 3","mot":"sud"},
+ {"partie":"test","q":"Par quoi le revêtement époxy est-il remplacé ?","source":"CR-09, ligne 3","mot":"résine"},
+ {"partie":"test","q":"Qui doit former les opérateurs au nouveau logiciel ?","source":"CR-05, ligne 7","mot":"Karim"},
+ {"partie":"test","q":"Le test des joints par grand froid est-il réussi ?","source":"CR-07, ligne 4","mot":"réussi"},
+ {"partie":"test","q":"À quelle date la réception par le client de la rame A est-elle projetée ?","source":"RAME-A.xml, tâche A5","mot":"12"},
+ {"partie":"test","q":"Quel est l'avancement des travaux électriques du dépôt ?","source":"DEPOT-C.xml, tâche C2","mot":"10"},
+ {"partie":"test","q":"De combien de jours la mise en service de la climatisation est-elle en retard ?","source":"RAME-B.xml, tâche B4","mot":"3"},
+ {"partie":"test","q":"Quelle est l'estimation à terminaison de la sous-traitance sur RAME-B ?","source":"budget.csv, RAME-B / Sous-traitance","mot":"71000"},
+ {"partie":"test","q":"Quel est l'écart de budget sur la main-d'œuvre de RAME-A ?","source":"budget.csv, RAME-A / Main-d'œuvre","mot":"18000"},
+ {"partie":"test","q":"Combien reste-t-il à faire sur le génie civil du dépôt ?","source":"budget.csv, DEPOT-C / Génie civil","mot":"65000"},
+ {"partie":"test","q":"Quel est le salaire de Camille ?","source":null},
+ {"partie":"test","q":"Quel est le nom du directeur du client ?","source":null},
+ {"partie":"test","q":"Quel est le budget de communication de RAME-A ?","source":null},
+ {"partie":"test","q":"Quand commence le projet RAME-D ?","source":null},
+ {"partie":"test","q":"Qui a gagné l'appel d'offres pour la signalisation ?","source":null},
+ {"partie":"test","q":"Combien d'accidents ont eu lieu sur RAME-B ?","source":null}
+]

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/project">
+  <Name>RAME-A</Name>
+  <Title>Rénovation des portes</Title>
+  <Tasks>
+    <Task>
+      <UID>1</UID>
+      <Name>Études des joints</Name>
+      <WBS>A1</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-01-04T08:00:00</Start>
+      <Finish>2027-01-22T17:00:00</Finish>
+    </Task>
+    <Task>
+      <UID>2</UID>
+      <Name>Approvisionnement des joints</Name>
+      <WBS>A2</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-01-25T08:00:00</Start>
+      <Finish>2027-02-19T17:00:00</Finish>
+      <PredecessorLink>
+        <PredecessorUID>1</PredecessorUID>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>3</UID>
+      <Name>Montage sur les rames</Name>
+      <WBS>A3</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-02-22T08:00:00</Start>
+      <Finish>2027-03-26T17:00:00</Finish>
+      <PredecessorLink>
+        <PredecessorUID>2</PredecessorUID>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>4</UID>
+      <Name>Formation des opérateurs</Name>
+      <WBS>A4</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-02-01T08:00:00</Start>
+      <Finish>2027-02-12T17:00:00</Finish>
+    </Task>
+    <Task>
+      <UID>5</UID>
+      <Name>Réception par le client</Name>
+      <WBS>A5</WBS>
+      <Milestone>1</Milestone>
+      <Start>2027-03-29T08:00:00</Start>
+      <Finish>2027-03-29T17:00:00</Finish>
+      <PredecessorLink>
+        <PredecessorUID>3</PredecessorUID>
+      </PredecessorLink>
+      <PredecessorLink>
+        <PredecessorUID>4</PredecessorUID>
+      </PredecessorLink>
+    </Task>
+  </Tasks>
+</Project>

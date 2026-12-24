@@ -1,0 +1,71 @@
+# Comptes rendus fictifs. [[type|responsable|échéance]] = étiquette, retirée avant toute analyse.
+## CR-01 | reglage | RAME-A | 2027-01-12 | Camille, Nadir, Sacha
+Point d'avancement de la rénovation des portes, réunion ouverte à 9 h.
+Les essais d'étanchéité de la semaine dernière sont terminés et le rapport est archivé.
+[[action|Nadir|2027-01-22]] Nadir envoie au fournisseur la liste des joints non conformes avant le 22 janvier.
+[[decision||]] Le comité retient la solution à double joint pour toute la série.
+[[risque||]] Si le fournisseur livre en retard, le montage de la rame 4 sera bloqué.
+Camille rappelle que le badge visiteur est obligatoire sur le site.
+[[action|Sacha|2027-01-15]] Sacha met à jour le planning de montage d'ici vendredi.
+## CR-02 | reglage | RAME-B | 2027-01-14 | Lou, Alix, Karim
+La climatisation de la voiture 2 fonctionne à nouveau depuis lundi.
+[[decision||]] Il est décidé de reporter la livraison du banc d'essai au mois de mars.
+[[action|Lou|2027-01-31]] Lou chiffre le surcoût du report pour la fin du mois.
+On pourrait un jour automatiser la saisie des heures, sans urgence.
+[[risque||]] Le budget de sous-traitance risque d'être dépassé si les heures continuent à ce rythme.
+[[action|Karim|]] Karim doit retrouver le certificat du pont roulant.
+Alix a déjà transmis les plans la semaine passée.
+## CR-03 | reglage | DEPOT-C | 2027-01-19 | Morgan, Ines, Theo
+[[action|Ines|2027-02-02]] Prochaine étape pour Ines : relire la procédure de levage sous quinzaine.
+[[decision||]] Accord de tous pour travailler en deux équipes à partir de février.
+L'action confiée à Theo sur le nettoyage des fosses est annulée.
+[[risque||]] Un seul technicien est habilité haute tension, son absence arrêterait le chantier.
+Les pauses café auront lieu dans la salle du fond.
+## CR-04 | test | RAME-A | 2027-01-26 | Camille, Nadir, Sacha
+Retour sur les actions précédentes : la liste des joints a bien été envoyée par Nadir.
+[[action|Camille|2027-02-05]] Camille organise la visite du fournisseur, à caler avant le 5 février.
+[[risque||]] Le nouveau joint n'a pas encore été testé par grand froid, on ne sait pas s'il tiendra.
+[[decision||]] Validation du devis complémentaire de 12 000 euros pour l'outillage.
+Sacha signale que la cantine sera fermée jeudi.
+[[action|Sacha|2027-01-29]] Il manque les photos de la rame 3 : Sacha les dépose sur l'espace partagé pour vendredi.
+Nadir demande s'il faudrait revoir la peinture, le sujet n'est pas tranché.
+## CR-05 | test | RAME-B | 2027-01-28 | Lou, Alix, Karim
+[[decision||]] On garde le prestataire actuel pour la peinture, malgré son tarif.
+[[action|Alix|2027-02-12]] Alix prépare le dossier de recette, échéance 12/02/2027.
+Karim a retrouvé le certificat du pont roulant, le point est clos.
+[[risque||]] Livraison des câbles incertaine : le transporteur ne confirme aucune date.
+[[action|Lou|2027-02-04]] Relancer le transporteur sous huit jours, c'est Lou qui s'en charge.
+La réunion de février n'est pas encore fixée.
+[[action|Karim|2027-02-28]] Karim formera deux opérateurs au nouveau logiciel d'ici fin février.
+## CR-06 | test | DEPOT-C | 2027-02-02 | Morgan, Ines, Theo
+Ines a relu la procédure de levage, elle est conforme.
+[[decision||]] La fosse 2 restera fermée jusqu'à la fin des travaux électriques.
+[[action|Theo|2027-02-10]] Theo commande les protections de sol, il faut que ce soit fait pour le 10 février.
+[[risque||]] Avec la pluie annoncée, la dalle pourrait ne pas sécher à temps pour la réception.
+Morgan propose de réfléchir à un second quai, idée à reprendre plus tard.
+[[action|Morgan|]] À la charge de Morgan : obtenir l'accord écrit de la mairie.
+Le chantier n'a connu aucun accident depuis le début.
+## CR-07 | test | RAME-A | 2027-02-09 | Camille, Nadir, Sacha
+La visite du fournisseur s'est bien passée.
+[[action|Nadir|2027-02-16]] Nadir compare les deux rapports de vibration pour la semaine prochaine.
+[[decision||]] Fini les essais de nuit : l'équipe repasse en journée dès lundi.
+Il n'y a plus de risque sur les joints, le test par grand froid est réussi.
+[[risque||]] Deux soudeurs partent en mars et leur remplacement n'est pas prévu.
+[[action|Camille|2027-02-19]] Camille doit faire signer le procès-verbal avant le 19 février.
+Sacha a pris des photos, elles sont en ligne.
+## CR-08 | test | RAME-B | 2027-02-11 | Lou, Alix, Karim
+[[action|Lou|2027-02-15]] Lou s'engage à fournir le nouveau chiffrage lundi.
+Le chiffrage précédent avait été fourni par Alix en janvier.
+[[decision||]] Le lot freinage est confié à l'atelier sud.
+[[decision||]] Les réunions passent à un rythme de deux semaines.
+[[risque||]] L'atelier sud est déjà très chargé et pourrait prendre du retard.
+Si le client insiste, on ajoutera peut-être une option éclairage.
+[[action|Alix|2027-02-26]] Pour le 26 février, Alix rédige la notice de maintenance.
+## CR-09 | test | DEPOT-C | 2027-02-16 | Morgan, Ines, Theo
+Les protections de sol sont arrivées, merci à Theo.
+[[action|Ines|2027-02-19]] Ines vérifie les habilitations de l'équipe d'ici vendredi.
+[[decision||]] Abandon du revêtement époxy au profit d'une résine classique.
+[[risque||]] La mairie n'a toujours pas répondu, l'ouverture du 15 mars est menacée.
+Theo se demande si le portail est assez large.
+[[action|Theo|2027-03-02]] Theo mesure le portail et donne la réponse sous quinzaine.
+La prochaine réunion se tiendra dans la salle 12.

@@ -20,6 +20,7 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 veille = ["page.html"]
+projets = ["schema.sql"]
 
 [tool.ruff]
 line-length = 120

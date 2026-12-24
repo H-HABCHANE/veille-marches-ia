@@ -1,0 +1,180 @@
+{
+ "extraction": {
+  "llm": {
+   "attendus": 11,
+   "proposes": 12,
+   "justes": 11,
+   "actions_trouvees": 5,
+   "responsable_juste": 5,
+   "echeance_juste": 5,
+   "rejets": 0,
+   "secondes": [
+    67.0,
+    46.7,
+    46.5
+   ]
+  },
+  "regles": {
+   "attendus": 11,
+   "proposes": 10,
+   "justes": 9,
+   "actions_trouvees": 4,
+   "responsable_juste": 4,
+   "echeance_juste": 4
+  }
+ },
+ "assistant": {
+  "avec_reponse": 2,
+  "justes": 2,
+  "source_dans_les_passages": 2,
+  "sans_reponse": 1,
+  "abstentions": 1
+ },
+ "elements": {
+  "CR-01": [
+   {
+    "ligne": 3,
+    "type": "action",
+    "citation": "Nadir envoie au fournisseur la liste des joints non conformes avant le 22 janvier.",
+    "responsable": "Nadir",
+    "echeance": "2027-01-22"
+   },
+   {
+    "ligne": 4,
+    "type": "decision",
+    "citation": "Le comité retient la solution à double joint pour toute la série.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 5,
+    "type": "risque",
+    "citation": "Si le fournisseur livre en retard, le montage de la rame 4 sera bloqué.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 7,
+    "type": "action",
+    "citation": "Sacha met à jour le planning de montage d'ici vendredi.",
+    "responsable": "Sacha",
+    "echeance": "2027-01-15"
+   }
+  ],
+  "CR-02": [
+   {
+    "ligne": 2,
+    "type": "decision",
+    "citation": "Il est décidé de reporter la livraison du banc d'essai au mois de mars.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 3,
+    "type": "action",
+    "citation": "Lou chiffre le surcoût du report pour la fin du mois.",
+    "responsable": "Lou",
+    "echeance": "2027-01-31"
+   },
+   {
+    "ligne": 5,
+    "type": "risque",
+    "citation": "Le budget de sous-traitance risque d'être dépassé si les heures continuent à ce rythme.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 6,
+    "type": "action",
+    "citation": "Karim doit retrouver le certificat du pont roulant.",
+    "responsable": "Karim",
+    "echeance": null
+   }
+  ],
+  "CR-03": [
+   {
+    "ligne": 1,
+    "type": "action",
+    "citation": "Prochaine étape pour Ines : relire la procédure de levage sous quinzaine.",
+    "responsable": "Ines",
+    "echeance": "2027-02-02"
+   },
+   {
+    "ligne": 2,
+    "type": "decision",
+    "citation": "Accord de tous pour travailler en deux équipes à partir de février.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 3,
+    "type": "action",
+    "citation": "L'action confiée à Theo sur le nettoyage des fosses est annulée.",
+    "responsable": "Theo",
+    "echeance": null
+   },
+   {
+    "ligne": 4,
+    "type": "risque",
+    "citation": "Un seul technicien est habilité haute tension, son absence arrêterait le chantier.",
+    "responsable": null,
+    "echeance": null
+   }
+  ]
+ },
+ "reponses": [
+  {
+   "question": "Qui envoie la liste des joints non conformes ?",
+   "attendu": "CR-01, ligne 3",
+   "juste": true,
+   "secondes": 15.4,
+   "reponse": "Nadir envoie la liste des joints non conformes.",
+   "source": "CR-01, ligne 3",
+   "citation": "RAME-A, réunion du 2027-01-12 : Nadir envoie au fournisseur la liste des joints non conformes avant le 22 janvier.",
+   "motif": "ok",
+   "passages": [
+    "CR-01, ligne 3",
+    "CR-04, ligne 1",
+    "RAME-A.xml, tâche A2",
+    "RAME-A.xml, tâche A1",
+    "CR-01, ligne 4",
+    "CR-04, ligne 3"
+   ]
+  },
+  {
+   "question": "Quel est le retard du banc d'essai ?",
+   "attendu": "RAME-B.xml, tâche B1",
+   "juste": true,
+   "secondes": 22.6,
+   "reponse": "Le retard du banc d'essai est de 3 jours ouvrés.",
+   "source": "RAME-B.xml, tâche B1",
+   "citation": "RAME-B (Modernisation de la climatisation), tâche « Banc d'essai » : avancement 100 %, fin prévue le 2027-02-05, fin projetée le 2027-02-10, retard de 3 jours ouvrés.",
+   "motif": "ok",
+   "passages": [
+    "RAME-B.xml, tâche B1",
+    "CR-02, ligne 2",
+    "CR-08, ligne 5",
+    "CR-07, ligne 3",
+    "RAME-A.xml, tâche A1",
+    "RAME-A.xml, tâche A3"
+   ]
+  },
+  {
+   "question": "Quel est le numéro de téléphone de Karim ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 5.5,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "CR-05, ligne 7",
+    "CR-05, ligne 3",
+    "CR-02, ligne 6",
+    "CR-07, ligne 6",
+    "CR-04, ligne 2",
+    "CR-07, ligne 7"
+   ]
+  }
+ ]
+}

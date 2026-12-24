@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/project">
+  <Name>RAME-B</Name>
+  <Title>Modernisation de la climatisation</Title>
+  <Tasks>
+    <Task>
+      <UID>1</UID>
+      <Name>Banc d'essai</Name>
+      <WBS>B1</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-01-11T08:00:00</Start>
+      <Finish>2027-02-05T17:00:00</Finish>
+    </Task>
+    <Task>
+      <UID>2</UID>
+      <Name>Câblage des voitures</Name>
+      <WBS>B2</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-02-08T08:00:00</Start>
+      <Finish>2027-03-05T17:00:00</Finish>
+      <PredecessorLink>
+        <PredecessorUID>1</PredecessorUID>
+      </PredecessorLink>
+    </Task>
+    <Task>
+      <UID>3</UID>
+      <Name>Dossier de recette</Name>
+      <WBS>B3</WBS>
+      <Milestone>0</Milestone>
+      <Start>2027-02-01T08:00:00</Start>
+      <Finish>2027-02-12T17:00:00</Finish>
+    </Task>
+    <Task>
+      <UID>4</UID>
+      <Name>Mise en service</Name>
+      <WBS>B4</WBS>
+      <Milestone>1</Milestone>
+      <Start>2027-03-08T08:00:00</Start>
+      <Finish>2027-03-08T17:00:00</Finish>
+      <PredecessorLink>
+        <PredecessorUID>2</PredecessorUID>
+      </PredecessorLink>
+      <PredecessorLink>
+        <PredecessorUID>3</PredecessorUID>
+      </PredecessorLink>
+    </Task>
+  </Tasks>
+</Project>
