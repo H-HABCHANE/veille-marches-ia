@@ -43,6 +43,11 @@ BOAMP ──► collecte ──► PostgreSQL + pgvector ──► agent LangGra
 - **Décision humaine imposée par la base.** Une contrainte SQL interdit une fiche « validée » sans décideur.
 - **Droits séparés.** Un jeton pour lire, un autre pour décider. Chaque décision est inscrite dans un journal.
 
+## Même méthode, autre usage : le suivi de projets
+
+[`src/projets/`](src/projets/README.md) réutilise le LLM local, la citation vérifiée et la validation humaine pour suivre des
+projets : planning Microsoft Project, budget, actions extraites des comptes rendus, assistant qui cite ses sources.
+
 ## Données personnelles et sécurité
 
 - Seuls les champs utiles sont lus (objet, acheteur public, dates, CPV, description). Les blocs de contact ne le sont pas.

@@ -117,6 +117,7 @@ def charger(con, dossier: Path) -> list[str]:
         importer_planning(con, f)
     inconnues = importer_suivi(con, dossier / "suivi.csv")
     importer_budget(con, dossier / "budget.csv")
+    con.executemany("INSERT OR IGNORE INTO anomalie VALUES (?)", [(i,) for i in inconnues])
     projeter(con)
     con.commit()
     return inconnues

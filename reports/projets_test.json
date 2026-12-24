@@ -1,0 +1,533 @@
+{
+ "extraction": {
+  "llm": {
+   "attendus": 26,
+   "proposes": 20,
+   "justes": 17,
+   "actions_trouvees": 13,
+   "responsable_juste": 13,
+   "echeance_juste": 13,
+   "rejets": 0,
+   "secondes": [
+    53.7,
+    42.5,
+    39.4,
+    31.2,
+    37.1,
+    57.2
+   ]
+  },
+  "regles": {
+   "attendus": 26,
+   "proposes": 16,
+   "justes": 14,
+   "actions_trouvees": 9,
+   "responsable_juste": 9,
+   "echeance_juste": 9
+  },
+  "par_type": {
+   "action": {
+    "attendus": 13,
+    "llm_justes": 13,
+    "llm_proposes": 15,
+    "regles_justes": 9,
+    "regles_proposes": 9
+   },
+   "decision": {
+    "attendus": 7,
+    "llm_justes": 2,
+    "llm_proposes": 3,
+    "regles_justes": 1,
+    "regles_proposes": 2
+   },
+   "risque": {
+    "attendus": 6,
+    "llm_justes": 2,
+    "llm_proposes": 2,
+    "regles_justes": 4,
+    "regles_proposes": 5
+   }
+  }
+ },
+ "assistant": {
+  "avec_reponse": 12,
+  "justes": 12,
+  "source_dans_les_passages": 12,
+  "sans_reponse": 6,
+  "abstentions": 6
+ },
+ "elements": {
+  "CR-04": [
+   {
+    "ligne": 2,
+    "type": "action",
+    "citation": "Camille organise la visite du fournisseur, à caler avant le 5 février.",
+    "responsable": "Camille",
+    "echeance": "2027-02-05"
+   },
+   {
+    "ligne": 6,
+    "type": "action",
+    "citation": "Il manque les photos de la rame 3 : Sacha les dépose sur l'espace partagé pour vendredi.",
+    "responsable": "Sacha",
+    "echeance": "2027-01-29"
+   },
+   {
+    "ligne": 4,
+    "type": "decision",
+    "citation": "Validation du devis complémentaire de 12 000 euros pour l'outillage.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 7,
+    "type": "decision",
+    "citation": "Nadir demande s'il faudrait revoir la peinture, le sujet n'est pas tranché.",
+    "responsable": null,
+    "echeance": null
+   }
+  ],
+  "CR-05": [
+   {
+    "ligne": 2,
+    "type": "action",
+    "citation": "Alix prépare le dossier de recette, échéance 12/02/2027.",
+    "responsable": "Alix",
+    "echeance": "2027-02-12"
+   },
+   {
+    "ligne": 5,
+    "type": "action",
+    "citation": "Relancer le transporteur sous huit jours, c'est Lou qui s'en charge.",
+    "responsable": "Lou",
+    "echeance": "2027-02-04"
+   },
+   {
+    "ligne": 7,
+    "type": "action",
+    "citation": "Karim formera deux opérateurs au nouveau logiciel d'ici fin février.",
+    "responsable": "Karim",
+    "echeance": "2027-02-28"
+   }
+  ],
+  "CR-06": [
+   {
+    "ligne": 3,
+    "type": "action",
+    "citation": "Theo commande les protections de sol, il faut que ce soit fait pour le 10 février.",
+    "responsable": "Theo",
+    "echeance": "2027-02-10"
+   },
+   {
+    "ligne": 4,
+    "type": "risque",
+    "citation": "Avec la pluie annoncée, la dalle pourrait ne pas sécher à temps pour la réception.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 6,
+    "type": "action",
+    "citation": "À la charge de Morgan : obtenir l'accord écrit de la mairie.",
+    "responsable": "Morgan",
+    "echeance": null
+   }
+  ],
+  "CR-07": [
+   {
+    "ligne": 2,
+    "type": "action",
+    "citation": "Nadir compare les deux rapports de vibration pour la semaine prochaine.",
+    "responsable": "Nadir",
+    "echeance": "2027-02-16"
+   },
+   {
+    "ligne": 6,
+    "type": "action",
+    "citation": "Camille doit faire signer le procès-verbal avant le 19 février.",
+    "responsable": "Camille",
+    "echeance": "2027-02-19"
+   }
+  ],
+  "CR-08": [
+   {
+    "ligne": 1,
+    "type": "action",
+    "citation": "Lou s'engage à fournir le nouveau chiffrage lundi.",
+    "responsable": "Lou",
+    "echeance": "2027-02-15"
+   },
+   {
+    "ligne": 3,
+    "type": "action",
+    "citation": "Le lot freinage est confié à l'atelier sud.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 7,
+    "type": "action",
+    "citation": "Pour le 26 février, Alix rédige la notice de maintenance.",
+    "responsable": "Alix",
+    "echeance": "2027-02-26"
+   }
+  ],
+  "CR-09": [
+   {
+    "ligne": 2,
+    "type": "action",
+    "citation": "Ines vérifie les habilitations de l'équipe d'ici vendredi.",
+    "responsable": "Ines",
+    "echeance": "2027-02-19"
+   },
+   {
+    "ligne": 3,
+    "type": "decision",
+    "citation": "Abandon du revêtement époxy au profit d'une résine classique.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 4,
+    "type": "risque",
+    "citation": "La mairie n'a toujours pas répondu, l'ouverture du 15 mars est menacée.",
+    "responsable": null,
+    "echeance": null
+   },
+   {
+    "ligne": 5,
+    "type": "action",
+    "citation": "Theo se demande si le portail est assez large.",
+    "responsable": "Theo",
+    "echeance": null
+   },
+   {
+    "ligne": 6,
+    "type": "action",
+    "citation": "Theo mesure le portail et donne la réponse sous quinzaine.",
+    "responsable": "Theo",
+    "echeance": "2027-03-02"
+   }
+  ]
+ },
+ "reponses": [
+  {
+   "question": "Quel devis a été validé pour l'outillage de la rame A ?",
+   "attendu": "CR-04, ligne 4",
+   "juste": true,
+   "secondes": 32.5,
+   "reponse": "Un devis complémentaire de 12 000 euros pour l'outillage a été validé.",
+   "source": "CR-04, ligne 4",
+   "citation": "RAME-A, réunion du 2027-01-26 : Validation du devis complémentaire de 12 000 euros pour l'outillage.",
+   "motif": "ok",
+   "passages": [
+    "CR-04, ligne 4",
+    "budget.csv, RAME-A / Pièces",
+    "CR-07, ligne 1",
+    "budget.csv, RAME-A / Main-d'œuvre",
+    "CR-05, ligne 1",
+    "CR-01, ligne 7"
+   ]
+  },
+  {
+   "question": "Pourquoi l'ouverture du dépôt est-elle menacée ?",
+   "attendu": "CR-09, ligne 4",
+   "juste": true,
+   "secondes": 28.0,
+   "reponse": "L'ouverture du dépôt est menacée parce que la mairie n'a pas encore répondu à la demande.",
+   "source": "CR-09, ligne 4",
+   "citation": "La mairie n'a toujours pas répondu, l'ouverture du 15 mars est menacée.",
+   "motif": "ok",
+   "passages": [
+    "CR-09, ligne 4",
+    "CR-09, ligne 5",
+    "CR-03, ligne 3",
+    "DEPOT-C.xml, tâche C4",
+    "CR-09, ligne 1",
+    "CR-06, ligne 3"
+   ]
+  },
+  {
+   "question": "À quel atelier le lot freinage est-il confié ?",
+   "attendu": "CR-08, ligne 3",
+   "juste": true,
+   "secondes": 25.4,
+   "reponse": "Le lot freinage est confié à l'atelier sud.",
+   "source": "CR-08, ligne 3",
+   "citation": "RAME-B, réunion du 2027-02-11 : Le lot freinage est confié à l'atelier sud.",
+   "motif": "ok",
+   "passages": [
+    "CR-08, ligne 3",
+    "CR-06, ligne 7",
+    "CR-08, ligne 5",
+    "CR-01, ligne 7",
+    "CR-09, ligne 1",
+    "CR-04, ligne 7"
+   ]
+  },
+  {
+   "question": "Par quoi le revêtement époxy est-il remplacé ?",
+   "attendu": "CR-09, ligne 3",
+   "juste": true,
+   "secondes": 27.7,
+   "reponse": "Le revêtement époxy est remplacé par une résine classique.",
+   "source": "CR-09, ligne 3",
+   "citation": "DEPOT-C, réunion du 2027-02-16 : Abandon du revêtement époxy au profit d'une résine classique.",
+   "motif": "ok",
+   "passages": [
+    "CR-09, ligne 3",
+    "CR-05, ligne 1",
+    "RAME-A.xml, tâche A2",
+    "CR-09, ligne 1",
+    "CR-06, ligne 1",
+    "CR-06, ligne 7"
+   ]
+  },
+  {
+   "question": "Qui doit former les opérateurs au nouveau logiciel ?",
+   "attendu": "CR-05, ligne 7",
+   "juste": true,
+   "secondes": 27.2,
+   "reponse": "Karim doit former les opérateurs au nouveau logiciel.",
+   "source": "CR-05, ligne 7",
+   "citation": "RAME-B, réunion du 2027-01-28 : Karim formera deux opérateurs au nouveau logiciel d'ici fin février.",
+   "motif": "ok",
+   "passages": [
+    "CR-05, ligne 7",
+    "RAME-A.xml, tâche A4",
+    "CR-08, ligne 6",
+    "CR-03, ligne 2",
+    "CR-05, ligne 1",
+    "CR-09, ligne 2"
+   ]
+  },
+  {
+   "question": "Le test des joints par grand froid est-il réussi ?",
+   "attendu": "CR-07, ligne 4",
+   "juste": true,
+   "secondes": 28.1,
+   "reponse": "Oui, le test par grand froid des joints est réussi.",
+   "source": "CR-07, ligne 4",
+   "citation": "RAME-A, réunion du 2027-02-09 : Il n'y a plus de risque sur les joints, le test par grand froid est réussi.",
+   "motif": "ok",
+   "passages": [
+    "CR-07, ligne 4",
+    "CR-04, ligne 3",
+    "CR-07, ligne 1",
+    "RAME-A.xml, tâche A1",
+    "CR-01, ligne 4",
+    "CR-01, ligne 2"
+   ]
+  },
+  {
+   "question": "À quelle date la réception par le client de la rame A est-elle projetée ?",
+   "attendu": "RAME-A.xml, tâche A5",
+   "juste": true,
+   "secondes": 39.7,
+   "reponse": "La réception par le client de la rame A est projetée le 2027-04-12.",
+   "source": "RAME-A.xml, tâche A5",
+   "citation": "RAME-A (Rénovation des portes), jalon « Réception par le client » : avancement 0 %, fin prévue le 2027-03-29, fin projetée le 2027-04-12, retard de 10 jours ouvrés.",
+   "motif": "ok",
+   "passages": [
+    "RAME-A.xml, tâche A5",
+    "CR-07, ligne 1",
+    "CR-01, ligne 7",
+    "RAME-A.xml, tâche A3",
+    "CR-04, ligne 2",
+    "RAME-A.xml, tâche A2"
+   ]
+  },
+  {
+   "question": "Quel est l'avancement des travaux électriques du dépôt ?",
+   "attendu": "DEPOT-C.xml, tâche C2",
+   "juste": true,
+   "secondes": 34.1,
+   "reponse": "L'avancement des travaux électriques du dépôt est de 10 %.",
+   "source": "DEPOT-C.xml, tâche C2",
+   "citation": "DEPOT-C (Extension du dépôt), tâche « Travaux électriques » : avancement 10 %",
+   "motif": "ok",
+   "passages": [
+    "DEPOT-C.xml, tâche C2",
+    "DEPOT-C.xml, tâche C1",
+    "DEPOT-C.xml, tâche C3",
+    "budget.csv, DEPOT-C / Électricité",
+    "CR-06, ligne 2",
+    "DEPOT-C.xml, tâche C4"
+   ]
+  },
+  {
+   "question": "De combien de jours la mise en service de la climatisation est-elle en retard ?",
+   "attendu": "RAME-B.xml, tâche B4",
+   "juste": true,
+   "secondes": 40.5,
+   "reponse": "La mise en service de la climatisation est en retard de 3 jours ouvrés.",
+   "source": "RAME-B.xml, tâche B4",
+   "citation": "RAME-B (Modernisation de la climatisation), jalon « Mise en service » : avancement 0 %, fin prévue le 2027-03-08, fin projetée le 2027-03-11, retard de 3 jours ouvrés.",
+   "motif": "ok",
+   "passages": [
+    "RAME-B.xml, tâche B4",
+    "RAME-B.xml, tâche B1",
+    "RAME-B.xml, tâche B3",
+    "RAME-B.xml, tâche B2",
+    "CR-02, ligne 1",
+    "CR-06, ligne 4"
+   ]
+  },
+  {
+   "question": "Quelle est l'estimation à terminaison de la sous-traitance sur RAME-B ?",
+   "attendu": "budget.csv, RAME-B / Sous-traitance",
+   "juste": true,
+   "secondes": 40.0,
+   "reponse": "L'estimation à terminaison de la sous-traitance sur RAME-B est de 71 000 euros.",
+   "source": "budget.csv, RAME-B / Sous-traitance",
+   "citation": "RAME-B (Modernisation de la climatisation), budget « Sous-traitance » : référence 60000 euros, engagé 58000, consommé 47000, reste à faire 24000, estimation à terminaison 71000, écart +11000.",
+   "motif": "ok",
+   "passages": [
+    "budget.csv, RAME-B / Sous-traitance",
+    "CR-02, ligne 5",
+    "CR-02, ligne 3",
+    "CR-08, ligne 3",
+    "CR-08, ligne 5",
+    "RAME-B.xml, tâche B1"
+   ]
+  },
+  {
+   "question": "Quel est l'écart de budget sur la main-d'œuvre de RAME-A ?",
+   "attendu": "budget.csv, RAME-A / Main-d'œuvre",
+   "juste": true,
+   "secondes": 43.3,
+   "reponse": "L'écart de budget sur la main-d'œuvre de RAME-A est de +18000 euros.",
+   "source": "budget.csv, RAME-A / Main-d'œuvre",
+   "citation": "RAME-A (Rénovation des portes), budget « Main-d'œuvre » : référence 95000 euros, engagé 60000, consommé 52000, reste à faire 61000, estimation à terminaison 113000, écart +18000.",
+   "motif": "ok",
+   "passages": [
+    "budget.csv, RAME-A / Main-d'œuvre",
+    "budget.csv, RAME-A / Pièces",
+    "CR-02, ligne 3",
+    "CR-02, ligne 5",
+    "budget.csv, RAME-B / Sous-traitance",
+    "CR-04, ligne 4"
+   ]
+  },
+  {
+   "question": "Combien reste-t-il à faire sur le génie civil du dépôt ?",
+   "attendu": "budget.csv, DEPOT-C / Génie civil",
+   "juste": true,
+   "secondes": 44.6,
+   "reponse": "Il reste 65 000 euros à faire sur le génie civil du dépôt.",
+   "source": "budget.csv, DEPOT-C / Génie civil",
+   "citation": "DEPOT-C (Extension du dépôt), budget « Génie civil » : référence 220000 euros, engagé 200000, consommé 150000, reste à faire 65000, estimation à terminaison 215000, écart -5000.",
+   "motif": "ok",
+   "passages": [
+    "budget.csv, DEPOT-C / Génie civil",
+    "DEPOT-C.xml, tâche C1",
+    "DEPOT-C.xml, tâche C3",
+    "DEPOT-C.xml, tâche C4",
+    "DEPOT-C.xml, tâche C2",
+    "CR-09, ligne 5"
+   ]
+  },
+  {
+   "question": "Quel est le salaire de Camille ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 19.6,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "CR-07, ligne 6",
+    "CR-04, ligne 2",
+    "CR-01, ligne 6",
+    "CR-05, ligne 7",
+    "budget.csv, DEPOT-C / Génie civil",
+    "budget.csv, RAME-B / Sous-traitance"
+   ]
+  },
+  {
+   "question": "Quel est le nom du directeur du client ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 16.2,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "CR-08, ligne 6",
+    "CR-09, ligne 6",
+    "CR-03, ligne 4",
+    "CR-09, ligne 4",
+    "CR-09, ligne 7",
+    "CR-09, ligne 5"
+   ]
+  },
+  {
+   "question": "Quel est le budget de communication de RAME-A ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 15.7,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "budget.csv, RAME-A / Main-d'œuvre",
+    "budget.csv, RAME-A / Pièces",
+    "CR-02, ligne 3",
+    "budget.csv, RAME-B / Sous-traitance",
+    "CR-04, ligne 4",
+    "budget.csv, RAME-B / Pièces"
+   ]
+  },
+  {
+   "question": "Quand commence le projet RAME-D ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 24.4,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "RAME-B.xml, tâche B2",
+    "RAME-A.xml, tâche A1",
+    "CR-05, ligne 7",
+    "RAME-A.xml, tâche A2",
+    "RAME-B.xml, tâche B1",
+    "RAME-A.xml, tâche A3"
+   ]
+  },
+  {
+   "question": "Qui a gagné l'appel d'offres pour la signalisation ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 16.3,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "CR-08, ligne 6",
+    "CR-02, ligne 7",
+    "CR-04, ligne 2",
+    "CR-09, ligne 1",
+    "CR-05, ligne 7",
+    "CR-07, ligne 1"
+   ]
+  },
+  {
+   "question": "Combien d'accidents ont eu lieu sur RAME-B ?",
+   "attendu": null,
+   "juste": true,
+   "secondes": 19.2,
+   "reponse": "Je ne trouve pas la réponse dans les documents.",
+   "source": null,
+   "motif": "aucun passage",
+   "passages": [
+    "CR-08, ligne 3",
+    "CR-08, ligne 4",
+    "budget.csv, RAME-B / Sous-traitance",
+    "CR-05, ligne 6",
+    "RAME-B.xml, tâche B2",
+    "CR-05, ligne 3"
+   ]
+  }
+ ]
+}

@@ -133,11 +133,11 @@ def test_assistant_refuse_une_reponse_non_sourcee():
 
 
 def test_page_et_jeton(pilote, monkeypatch):
-    con, inconnues = pilote
+    con, _ = pilote
     suivi.enregistrer(con, CR, [{"ligne": 1, "type": "action", "citation": "<script>x</script> Nadir",
                                  "responsable": "Nadir", "echeance": None}])
     monkeypatch.setenv("PROJETS_JETON", "secret-test")
-    client = TestClient(api.creer(con, inconnues, date(2027, 2, 16)))
+    client = TestClient(api.creer(con, date(2027, 2, 16)))
     html = client.get("/").text
     assert "absent du tableur" in html and "Z9" in html and "<script>" not in html
     corps = {"valider": True, "par": "Camille", "echeance": "2027-02-01"}
@@ -149,3 +149,13 @@ def test_page_et_jeton(pilote, monkeypatch):
     monkeypatch.delenv("PROJETS_JETON")
     assert client.post("/elements/1/cloture", json={"preuve": "photo", "par": "Camille"},
                        headers={"X-Jeton": ""}).status_code == 401
+
+
+def test_demo_sans_llm(tmp_path, monkeypatch):
+    from projets.__main__ import main
+
+    monkeypatch.setenv("PROJETS_DB", str(tmp_path / "p.db"))
+    main(["demo"])
+    main(["demo"])                                                              # relancer ne crée pas de doublon
+    con = pilotage.ouvrir(str(tmp_path / "p.db"))
+    assert con.execute("SELECT count(*) FROM element WHERE statut = 'propose'").fetchone()[0] == 20

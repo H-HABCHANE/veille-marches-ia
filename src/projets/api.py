@@ -46,7 +46,7 @@ def tableau(titre: str, entetes: list[str], lignes: list[tuple]) -> str:
     return f"<h2>{escape(titre)}</h2><table><tr>{''.join(f'<th>{escape(e)}</th>' for e in entetes)}</tr>{corps}</table>"
 
 
-def page(con, inconnues: list[str], jour: date) -> str:
+def page(con, jour: date) -> str:
     retards = [(t["projet"], t["nom"], "Jalon" if t["jalon"] else "Tâche", t["fin_ref"], t["fin_projetee"],
                 f"!{t['retard']} jours" + (" (absent du tableur)" if t["retard_saisi"] < t["retard"] else ""))
                for t in pilotage.ecarts(con) if t["retard"] > 0]
@@ -65,14 +65,15 @@ def page(con, inconnues: list[str], jour: date) -> str:
             + tableau("Actions à relancer", ["Projet", "Action", "Responsable", "Échéance", "Motif"], relances)
             + tableau("Proposé par l'IA, à valider", ["N°", "Type", "Citation", "Responsable", "Échéance", "Source"],
                       a_valider)
-            + tableau("Incohérences d'import", ["Détail"], [(i,) for i in inconnues]))
+            + tableau("Incohérences d'import", ["Détail"],
+                      [tuple(a) for a in con.execute("SELECT detail FROM anomalie")]))
 
 
-def creer(con=None, inconnues: list[str] | None = None, jour: date | None = None) -> FastAPI:
+def creer(con=None, jour: date | None = None) -> FastAPI:
     if con is None:
         con = pilotage.ouvrir(os.environ.get("PROJETS_DB", ":memory:"))
         if not con.execute("SELECT 1 FROM projet").fetchone():
-            inconnues = pilotage.charger(con, DOSSIER)
+            pilotage.charger(con, DOSSIER)
     app = FastAPI(title="Suivi des projets")
 
     def autoriser(jeton: str | None):
@@ -82,7 +83,7 @@ def creer(con=None, inconnues: list[str] | None = None, jour: date | None = None
 
     @app.get("/", response_class=HTMLResponse)
     async def accueil():
-        return page(con, inconnues or [], jour or date.today())
+        return page(con, jour or date.today())
 
     @app.get("/elements")
     async def elements(statut: str = "propose"):

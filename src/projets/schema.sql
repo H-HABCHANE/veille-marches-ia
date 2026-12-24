@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS budget (
     reference REAL NOT NULL CHECK (reference > 0), engage REAL NOT NULL CHECK (engage >= 0),
     consomme REAL NOT NULL CHECK (consomme >= 0), reste_a_faire REAL NOT NULL CHECK (reste_a_faire >= 0),
     PRIMARY KEY (projet, poste));
+CREATE TABLE IF NOT EXISTS anomalie (detail TEXT PRIMARY KEY);                 -- lignes d'import non rapprochées
 CREATE TABLE IF NOT EXISTS document (code TEXT PRIMARY KEY, projet TEXT NOT NULL REFERENCES projet, jour TEXT NOT NULL,
     texte TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS element (

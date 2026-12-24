@@ -5,6 +5,7 @@ python scripts/evaluer_projets.py --partie reglage | test
 
 import argparse
 import json
+import re
 import time
 from pathlib import Path
 
@@ -28,6 +29,13 @@ def mesurer(crs: list[dict], sorties: dict[str, list[dict]]) -> dict:
             dates += ref[c]["echeance"] == pred[c]["echeance"]
     return {"attendus": attendus, "proposes": proposes, "justes": vrais, "actions_trouvees": actions,
             "responsable_juste": resp, "echeance_juste": dates}
+
+
+def reponse_juste(q: dict, r: dict) -> bool:
+    """Bonne source et mot attendu. « 71 000 » et « 71000 » sont le même nombre."""
+    if q["source"] is None or r["source"] != q["source"]:
+        return r["source"] == q["source"]
+    return q["mot"].lower() in re.sub(r"(?<=\d)\s(?=\d{3}\b)", "", r["reponse"]).lower()
 
 
 def main():
@@ -57,7 +65,7 @@ def main():
     for q in questions:
         t = time.perf_counter()
         r = assistant.repondre(q["q"], corpus, vecteurs, encoder, llm_q)
-        juste = r["source"] == q["source"] and (q["source"] is None or q["mot"].lower() in r["reponse"].lower())
+        juste = reponse_juste(q, r)
         reponses.append({"question": q["q"], "attendu": q["source"], "juste": juste,
                          "secondes": round(time.perf_counter() - t, 1)} | r)
         print("juste " if juste else "ÉCART ", q["q"], "->", r["source"], r["reponse"], r["motif"], flush=True)
